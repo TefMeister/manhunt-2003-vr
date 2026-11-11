@@ -3,8 +3,9 @@
 A VR conversion mod for **Manhunt** (2003) — the goal is stereo rendering and
 6DOF head tracking, built on the game's **RenderWare** engine foundation.
 
-> **Status: work in progress, nothing playable released yet.** The game reaches a headset simulator
-> with one picture per eye, and head tracking turns the view the right way. The real headset is next.
+> **Status: paused since 2026-11-02, nothing released.** Someone else is making a Manhunt VR mod, so
+> we stopped. Where it stood: first person, sneak kills and the kill camera worked in a real headset
+> (2026-10-30); the body and hands were next.
 
 ## What this will be
 
