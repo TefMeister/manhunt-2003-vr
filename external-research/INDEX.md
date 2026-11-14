@@ -1,6 +1,6 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-01 (estate sweep) — CHECK-IN.** Inbox drained: the view-offset lead was confirmed in Manhunt's own camera code and the fix built on it (headset verdict pending); nothing new searched.
+**Last `/gr` pass: 2026-11-14 — CHECK-IN.** Watch list: a web search still finds no public Manhunt VR mod (only the RTX Remix overhaul, not VR); nothing new.
 
 _Previous: **Last `/gr` pass: 2026-10-26 (estate sweep) — CHECK-IN.** Inbox empty. For the remaining eye gap: librw shows RenderWare's view offset also moves the eye (off-axis shift, window held at 1 unit), about 0.35 units extra gap with the Quest 3 lens; one topic, pointer sent to the dossier inbox._
 
