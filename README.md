@@ -1,5 +1,11 @@
 # manhunt-2003-vr
 
+> ### ⏸️ Paused (2026-11-02)
+>
+> **A VR mod for Manhunt is being made by someone else.** Our own first VR test build (0.1.0, early and unfinished) stays on the [Releases page](https://github.com/TefMeister/manhunt-2003-vr/releases).
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 **Manhunt (2003)** — a flat-to-VR modding project.
 
 Consolidated on 2026-08-30: each folder below used to be one of this project's
