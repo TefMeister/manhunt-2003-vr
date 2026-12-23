@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: still no PC VR mod found (MANHUNTVR on GitHub is a browser fan game, not a mod). Nothing new.
+**Last `/gr` pass: 2026-12-23 — CHECK-IN.** Inbox empty; watch check only: one web search and one GitHub search found no Manhunt VR mod. Nothing new for our own work.
+
+_Previous: **Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: still no PC VR mod found (MANHUNTVR on GitHub is a browser fan game, not a mod). Nothing new._
 
 _Previous: **Last `/gr` pass: 2026-11-14 — CHECK-IN.** Watch list: a web search still finds no public Manhunt VR mod (only the RTX Remix overhaul, not VR); nothing new._
 
